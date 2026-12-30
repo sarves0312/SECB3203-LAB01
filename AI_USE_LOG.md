@@ -4,16 +4,16 @@
 
 - Course: SECB3203
 - Assessment: Lab 1
-- Student name: Yaaswiny Abbiramavally Thinaharan
-- Matric no: A24CS0213
-- Group ID: n/a
-- AI level: Level 1
-- Tools cited: <UTM format, e.g. OpenAI (2026). ChatGPT (GPT-5). Retrieved 12 October 2026 from https://chat.openai.com>
+- Student name: SARVESWARI A/P VASUTHEVAN
+- Matric no: A24CS0185
+- Group ID: 
+- AI level: 1
+- Tools cited: Google (2026). Gemini. Retrieved 30 December 2026 from https://gemini.google.com
 
 ## Declaration (tick exactly one)
 
 - [ ] NIL RETURN: I did not use any generative AI tool for this assessment.
-- [X] I used AI. Every interaction that influenced my work is logged below. The log is true and complete.
+- [/] I used AI. Every interaction that influenced my work is logged below. The log is true and complete.
 
 ## Entry 1
 

@@ -1,6 +1,6 @@
 # SECB3203 Lab 1 - Python fundamentals and a reproducible project
 
-Student: Yaaswiny Abbiramavally Thinaharan , A24CS0213
+Student: SARVESWARI A/P VASUTHEVAN
 
 ## Setup
 
